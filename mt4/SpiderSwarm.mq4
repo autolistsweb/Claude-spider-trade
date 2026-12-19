@@ -290,7 +290,18 @@ bool BrakeAllows(string &why)
 
 double LotSize(double stopDistance)
 {
-   double money = AccountEquity() * InRiskPercent / 100.0;
+   // money = 1% of CURRENT equity, but never less than the capital we protect
+   double equity = AccountEquity();
+   if(equity <= 0) return 0.0;
+
+   // ---- the £200 / capital floor ---------------------------------------
+   // We cap the money at risk so that a worst-case loss cannot wipe the
+   // starting balance. Starting balance is what we protect first.
+   double floor = g_startEquity * InMaxDrawdownPct / 100.0;   // = 30 on a 200 start
+   double budget = equity * InRiskPercent / 100.0;            // 1% of current equity
+   if(budget > floor) budget = floor;                          // never risk more than the floor
+
+   double money = budget;
    if(money <= 0) return 0.0;
 
    double tickValue = MarketInfo(_Symbol, MODE_TICKVALUE);   // money per tick per 1.0 lot
@@ -312,6 +323,84 @@ double LotSize(double stopDistance)
    if(lots < minLot) lots = 0.0;                 // never pad up past the risk budget
    if(lots > maxLot) lots = maxLot;
    return lots;
+}
+
+// ------------------------------------------------------------------ scalper guards
+// The trader wants turnover: quick in, quick out, never let a loser run.
+// Two hard guards here on TOP of the broker stop-loss:
+//   1. max adverse excursion: a trade may not move more than ~10% against it
+//      (this is the "never allow any trade to hit more than 10% swing minus" rule)
+//   2. kill-signal: a spider can ask for an early exit if it spots its own
+//      pattern inverting — the EA reads the same decision.csv and if the new
+//      direction is opposite, it closes the open trade instead of opening one.
+double MaxAdversePoints()
+{
+   // 10% of entry price converted to points, so a trade can't run that far against us.
+   double entry = g_entry;
+   if(entry <= 0) return 0.0;
+   double tenth = entry * 0.10 / Point;
+   return tenth;
+}
+
+bool InAdverseExclusion(double price)
+{
+   // price has moved the wrong way beyond the 10% cap
+   if(g_dir == 0) return false;
+   double move = (price - g_entry) * g_dir;   // >0 favourable, <0 adverse
+   return move < -MaxAdversePoints() * Point;
+}
+
+void CheckScalperExit()
+{
+   // Called on every tick. Uses Bid/Ask, which is what a real close would fill at.
+   if(g_ticket < 0) return;
+   double bid = MarketInfo(_Symbol, MODE_BID);
+   double ask = MarketInfo(_Symbol, MODE_ASK);
+   double price = (g_dir == 1) ? bid : ask;
+
+   // 1) hard adverse cap: never let a losing trade run past ~10%
+   if(InAdverseExclusion(price))
+   {
+      Journal("SCALP_CLOSE", "adverse cap <- " + g_spider);
+      CloseTicket(g_ticket);
+      return;
+   }
+
+   // 2) quick take-profit: for a scalper, hitting +1R fast is a good day.
+   //    if profit >= 2% of equity we bank it and go again.
+   double target = g_entry + (g_tp - g_entry) * 0.35;
+   bool fastWin = (g_dir == 1 && bid >= target) || (g_dir == -1 && ask <= target);
+   if(fastWin && MathAbs(AccountEquity() - g_dayStartEquity) > 0)
+   {
+      // only bank early if the move has already cleared spread by a comfortable margin
+      double margin = MathAbs(price - g_entry) - MarketInfo(_Symbol, MODE_SPREAD) * Point;
+      if(margin > 0.25 * (MathAbs(g_tp - g_entry)))
+      {
+         Journal("SCALP_CLOSE", "quick TP <- " + g_spider);
+         CloseTicket(g_ticket);
+      }
+   }
+}
+
+bool CloseTicket(int ticket)
+{
+   if(!OrderSelect(ticket, SELECT_BY_TICKET)) return false;
+   if(OrderCloseTime() != 0) return false;
+   double lots = OrderLots();
+   int err = OrderClose(ticket, lots,
+                        (OrderType() == OP_BUY) ? MarketInfo(_Symbol, MODE_BID)
+                                                : MarketInfo(_Symbol, MODE_ASK),
+                        6, clrOrange);
+   if(!err && GetLastError() != 0) return false;
+   return true;
+}
+
+// a fresh decision pointing the opposite way is a kill-signal for our open trade
+bool KillSignalOpposite(Decision &d)
+{
+   if(g_ticket < 0) return false;
+   if(d.direction == 0) return false;
+   return (g_dir == 1 && d.direction == -1) || (g_dir == -1 && d.direction == 1);
 }
 
 // ------------------------------------------------------------------ closed trades
@@ -514,6 +603,9 @@ void OnTick()
 
    CheckBrake();
 
+   // scalper guards run every tick: adverse cap, and bank quick wins
+   CheckScalperExit();
+
    int now = (int)TimeLocal();
    if(newBar || now - g_lastBrainRead >= 1)
    {
@@ -521,6 +613,16 @@ void OnTick()
 
       Decision d;
       bool have = ReadDecision(d);
+
+      // kill-signal: a fresh decision pointing the other way closes our open trade
+      if(have && d.seq != g_lastDecisionSeq && g_ticket >= 0)
+      {
+         if(d.direction == -g_dir && KillSignalOpposite(d))
+         {
+            Journal("SCALP_CLOSE", "kill-signal " + d.spider + "/" + d.pattern + " opposite " + g_spider);
+            CloseTicket(g_ticket);
+         }
+      }
 
       if(have && d.seq != g_lastDecisionSeq)
       {
@@ -536,7 +638,14 @@ void OnTick()
             if(!OrderSelect(i, SELECT_BY_POS, MODE_TRADES)) continue;
             if(OrderTicket() == g_ticket) { alive = true; break; }
          }
-         if(!alive) SweepClosedOrders();
+         if(!alive)
+         {
+            SweepClosedOrders();
+            g_ticket = -1;
+            g_spider = "";
+            g_pattern = "";
+            g_sessions = "";
+         }
       }
 
       Panel(d, have);

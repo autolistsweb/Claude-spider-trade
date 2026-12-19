@@ -27,7 +27,7 @@
         0.359778
       ],
       "bias": -0.658588,
-      "signals": 2492,
+      "signals": 5068,
       "trades": 3,
       "wins": 0,
       "pnl_atr": -1.6286,
@@ -53,7 +53,7 @@
         0.237933
       ],
       "bias": -0.582393,
-      "signals": 1792,
+      "signals": 3640,
       "trades": 2,
       "wins": 0,
       "pnl_atr": -1.3839,
@@ -79,7 +79,7 @@
         0.44608
       ],
       "bias": -0.49779,
-      "signals": 1481,
+      "signals": 3015,
       "trades": 2,
       "wins": 1,
       "pnl_atr": -1.0992,
@@ -105,7 +105,7 @@
         0.322113
       ],
       "bias": -0.596804,
-      "signals": 1683,
+      "signals": 3423,
       "trades": 3,
       "wins": 0,
       "pnl_atr": -1.5,
@@ -131,7 +131,7 @@
         0.286377
       ],
       "bias": -0.228371,
-      "signals": 22,
+      "signals": 44,
       "trades": 5,
       "wins": 3,
       "pnl_atr": 1.8,
@@ -157,7 +157,7 @@
         0.030406
       ],
       "bias": -0.597957,
-      "signals": 11,
+      "signals": 22,
       "trades": 3,
       "wins": 0,
       "pnl_atr": -1.65,
@@ -183,7 +183,7 @@
         0.27803
       ],
       "bias": -0.357358,
-      "signals": 49,
+      "signals": 100,
       "trades": 2,
       "wins": 0,
       "pnl_atr": -1.1111,
@@ -209,7 +209,7 @@
         0.424229
       ],
       "bias": -0.463133,
-      "signals": 3528,
+      "signals": 7178,
       "trades": 2,
       "wins": 1,
       "pnl_atr": -0.1705,
@@ -235,7 +235,7 @@
         0.060311
       ],
       "bias": -0.496463,
-      "signals": 49,
+      "signals": 101,
       "trades": 7,
       "wins": 4,
       "pnl_atr": 2.375,
@@ -261,7 +261,7 @@
         0.313448
       ],
       "bias": -0.436633,
-      "signals": 199,
+      "signals": 406,
       "trades": 2,
       "wins": 0,
       "pnl_atr": -1.625,
@@ -287,7 +287,7 @@
         0.233127
       ],
       "bias": -0.548901,
-      "signals": 1792,
+      "signals": 3640,
       "trades": 3,
       "wins": 1,
       "pnl_atr": -0.3783,
@@ -313,7 +313,7 @@
         0.217474
       ],
       "bias": -0.51247,
-      "signals": 1102,
+      "signals": 2251,
       "trades": 2,
       "wins": 0,
       "pnl_atr": -1.2536,
@@ -339,7 +339,7 @@
         0.27246
       ],
       "bias": -0.381995,
-      "signals": 1538,
+      "signals": 3133,
       "trades": 4,
       "wins": 3,
       "pnl_atr": 0.8465,
@@ -365,7 +365,7 @@
         0.3
       ],
       "bias": -0.542891,
-      "signals": 1681,
+      "signals": 3415,
       "trades": 3,
       "wins": 1,
       "pnl_atr": -1.25,
@@ -391,7 +391,7 @@
         0.43098
       ],
       "bias": -0.288508,
-      "signals": 14,
+      "signals": 28,
       "trades": 3,
       "wins": 1,
       "pnl_atr": -0.2,
@@ -417,7 +417,7 @@
         0.312264
       ],
       "bias": -0.355937,
-      "signals": 24,
+      "signals": 48,
       "trades": 2,
       "wins": 0,
       "pnl_atr": -1.1,
@@ -443,7 +443,7 @@
         0.289131
       ],
       "bias": -0.288614,
-      "signals": 42,
+      "signals": 88,
       "trades": 3,
       "wins": 1,
       "pnl_atr": -0.1112,
@@ -469,7 +469,7 @@
         0.297071
       ],
       "bias": -0.486875,
-      "signals": 3841,
+      "signals": 7816,
       "trades": 1,
       "wins": 0,
       "pnl_atr": -1.15,
@@ -495,7 +495,7 @@
         0.421924
       ],
       "bias": -0.417759,
-      "signals": 43,
+      "signals": 86,
       "trades": 2,
       "wins": 0,
       "pnl_atr": -1.2084,
@@ -521,7 +521,7 @@
         0.234251
       ],
       "bias": -0.294985,
-      "signals": 171,
+      "signals": 351,
       "trades": 3,
       "wins": 1,
       "pnl_atr": -0.5,
@@ -651,7 +651,7 @@
         0.15233
       ],
       "bias": -0.437741,
-      "signals": 57,
+      "signals": 118,
       "trades": 2,
       "wins": 0,
       "pnl_atr": -1.2389,
@@ -677,7 +677,7 @@
         0.251082
       ],
       "bias": -0.462766,
-      "signals": 428,
+      "signals": 870,
       "trades": 3,
       "wins": 1,
       "pnl_atr": -0.2219,
@@ -703,7 +703,7 @@
         0.30514
       ],
       "bias": -0.573937,
-      "signals": 6612,
+      "signals": 13459,
       "trades": 3,
       "wins": 4,
       "pnl_atr": 1.0039,
@@ -729,7 +729,7 @@
         0.297059
       ],
       "bias": -0.499123,
-      "signals": 16070,
+      "signals": 32665,
       "trades": 0,
       "wins": 5,
       "pnl_atr": 0.0364,
@@ -755,7 +755,7 @@
         0.356957
       ],
       "bias": -0.496582,
-      "signals": 16,
+      "signals": 33,
       "trades": 5,
       "wins": 2,
       "pnl_atr": 0.5,
@@ -781,7 +781,7 @@
         0.194344
       ],
       "bias": -0.569588,
-      "signals": 4218,
+      "signals": 8554,
       "trades": 1,
       "wins": 1,
       "pnl_atr": -1.0051,
@@ -859,7 +859,7 @@
         0.217326
       ],
       "bias": -0.487416,
-      "signals": 1603,
+      "signals": 3258,
       "trades": 0,
       "wins": 1,
       "pnl_atr": -0.7779,
@@ -911,7 +911,7 @@
         0.166498
       ],
       "bias": -0.64068,
-      "signals": 919,
+      "signals": 1854,
       "trades": 3,
       "wins": 1,
       "pnl_atr": -1.4785,
@@ -937,7 +937,7 @@
         0.236175
       ],
       "bias": -0.754095,
-      "signals": 1171,
+      "signals": 2381,
       "trades": 6,
       "wins": 2,
       "pnl_atr": -0.1333,
@@ -963,7 +963,7 @@
         0.260846
       ],
       "bias": -0.401956,
-      "signals": 508,
+      "signals": 1037,
       "trades": 4,
       "wins": 2,
       "pnl_atr": 0.645,
@@ -989,7 +989,7 @@
         0.302701
       ],
       "bias": -0.366771,
-      "signals": 570,
+      "signals": 1165,
       "trades": 4,
       "wins": 2,
       "pnl_atr": 0.8464,
@@ -1015,7 +1015,7 @@
         0.29297
       ],
       "bias": -0.419908,
-      "signals": 815,
+      "signals": 1652,
       "trades": 4,
       "wins": 3,
       "pnl_atr": 0.9333,
@@ -1041,7 +1041,7 @@
         0.216453
       ],
       "bias": -0.507124,
-      "signals": 597,
+      "signals": 1237,
       "trades": 1,
       "wins": 0,
       "pnl_atr": -1.2358,
@@ -1067,7 +1067,7 @@
         0.228852
       ],
       "bias": -0.398993,
-      "signals": 468,
+      "signals": 955,
       "trades": 2,
       "wins": 1,
       "pnl_atr": -0.9071,
@@ -1093,7 +1093,7 @@
         0.205734
       ],
       "bias": -0.648319,
-      "signals": 504,
+      "signals": 1028,
       "trades": 3,
       "wins": 1,
       "pnl_atr": -1.4214,
@@ -1119,7 +1119,7 @@
         0.057924
       ],
       "bias": -0.68349,
-      "signals": 561,
+      "signals": 1146,
       "trades": 6,
       "wins": 4,
       "pnl_atr": 1.3714,
@@ -1145,7 +1145,7 @@
         0.352778
       ],
       "bias": -0.501043,
-      "signals": 561,
+      "signals": 1146,
       "trades": 2,
       "wins": 4,
       "pnl_atr": -0.3786,
@@ -1171,7 +1171,7 @@
         0.324217
       ],
       "bias": -0.530119,
-      "signals": 4415,
+      "signals": 8992,
       "trades": 3,
       "wins": 3,
       "pnl_atr": -0.0947,
@@ -1179,6 +1179,240 @@
         0.3,
         1.5,
         2.5
+      ]
+    },
+    "P70": {
+      "pattern": "Bullish Flag",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.2,
+        1.2,
+        2.4
+      ]
+    },
+    "P70b": {
+      "pattern": "Bearish Flag",
+      "family": "Chart",
+      "direction": -1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.2,
+        1.2,
+        2.4
+      ]
+    },
+    "P71": {
+      "pattern": "Cup & Handle",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.3,
+        1.6,
+        3.2
+      ]
+    },
+    "P72": {
+      "pattern": "Rectangle",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.25,
+        1.4,
+        2.8
+      ]
+    },
+    "P73": {
+      "pattern": "Rounding Bottom",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.3,
+        1.6,
+        3.0
+      ]
+    },
+    "P74": {
+      "pattern": "Diamond Top",
+      "family": "Chart",
+      "direction": -1,
+      "weights": [
+        0.362719,
+        -0.231327,
+        0.075732,
+        -0.229062,
+        0.024485,
+        -0.091238,
+        0.267959,
+        -0.042855,
+        0.360878
+      ],
+      "bias": -0.546115,
+      "signals": 1772,
+      "trades": 4,
+      "wins": 1,
+      "pnl_atr": -0.5,
+      "playbook": [
+        0.3,
+        1.6,
+        3.2
+      ]
+    },
+    "P75": {
+      "pattern": "Broadening Wedge",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.3,
+        1.6,
+        3.0
+      ]
+    },
+    "P65": {
+      "pattern": "Symmetrical Triangle",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.25,
+        1.5,
+        3.0
+      ]
+    },
+    "P66": {
+      "pattern": "Head & Shoulders v2",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.3,
+        1.8,
+        3.5
       ]
     }
   },
@@ -1190,31 +1424,31 @@
           "trades": 3,
           "wins": 0,
           "pnl_atr": -1.5643,
-          "avg_atr": 0.645164,
+          "avg_atr": 0.626589,
           "long": 2,
           "short": 1
         },
         "london": {
-          "trades": 50,
-          "wins": 15,
-          "pnl_atr": -4.2088,
-          "avg_atr": 0.609619,
+          "trades": 52,
+          "wins": 16,
+          "pnl_atr": -3.7088,
+          "avg_atr": 0.590387,
           "long": 32,
-          "short": 18
+          "short": 20
         },
         "new_york": {
-          "trades": 47,
+          "trades": 48,
           "wins": 14,
-          "pnl_atr": -4.0366,
-          "avg_atr": 0.699086,
+          "pnl_atr": -4.5366,
+          "avg_atr": 0.681569,
           "long": 24,
-          "short": 23
+          "short": 24
         },
         "overlap_london_new_york": {
           "trades": 26,
           "wins": 8,
           "pnl_atr": -1.9681,
-          "avg_atr": 0.654836,
+          "avg_atr": 0.638347,
           "long": 15,
           "short": 11
         },
@@ -1222,7 +1456,7 @@
           "trades": 19,
           "wins": 4,
           "pnl_atr": -4.0981,
-          "avg_atr": 0.64553,
+          "avg_atr": 0.626733,
           "long": 11,
           "short": 8
         },
@@ -1230,31 +1464,31 @@
           "trades": 11,
           "wins": 5,
           "pnl_atr": 1.3857,
-          "avg_atr": 0.664139,
+          "avg_atr": 0.652259,
           "long": 7,
           "short": 4
         },
         "hour_08": {
-          "trades": 6,
-          "wins": 1,
-          "pnl_atr": -1.731,
-          "avg_atr": 0.559364,
+          "trades": 7,
+          "wins": 2,
+          "pnl_atr": -0.731,
+          "avg_atr": 0.539117,
           "long": 4,
-          "short": 2
+          "short": 3
         },
         "day_wed": {
-          "trades": 22,
-          "wins": 9,
-          "pnl_atr": 1.8373,
-          "avg_atr": 0.648384,
+          "trades": 23,
+          "wins": 10,
+          "pnl_atr": 2.8373,
+          "avg_atr": 0.623502,
           "long": 11,
-          "short": 11
+          "short": 12
         },
         "hour_15": {
           "trades": 10,
           "wins": 2,
           "pnl_atr": -2.1895,
-          "avg_atr": 0.68713,
+          "avg_atr": 0.673009,
           "long": 4,
           "short": 6
         },
@@ -1262,7 +1496,7 @@
           "trades": 6,
           "wins": 3,
           "pnl_atr": 1.4107,
-          "avg_atr": 0.713564,
+          "avg_atr": 0.700627,
           "long": 3,
           "short": 3
         },
@@ -1270,7 +1504,7 @@
           "trades": 22,
           "wins": 7,
           "pnl_atr": -0.7443,
-          "avg_atr": 0.678893,
+          "avg_atr": 0.658089,
           "long": 15,
           "short": 7
         },
@@ -1278,7 +1512,7 @@
           "trades": 7,
           "wins": 3,
           "pnl_atr": 0.9107,
-          "avg_atr": 0.758013,
+          "avg_atr": 0.743063,
           "long": 4,
           "short": 3
         },
@@ -1286,39 +1520,39 @@
           "trades": 8,
           "wins": 3,
           "pnl_atr": 0.319,
-          "avg_atr": 0.569406,
+          "avg_atr": 0.550265,
           "long": 5,
           "short": 3
         },
         "day_thu": {
-          "trades": 22,
+          "trades": 23,
           "wins": 5,
-          "pnl_atr": -4.1897,
-          "avg_atr": 0.644662,
+          "pnl_atr": -4.6897,
+          "avg_atr": 0.619212,
           "long": 16,
-          "short": 6
+          "short": 7
         },
         "hour_16": {
           "trades": 5,
           "wins": 0,
           "pnl_atr": -2.6841,
-          "avg_atr": 0.713146,
+          "avg_atr": 0.697049,
           "long": 2,
           "short": 3
         },
         "day_fri": {
-          "trades": 15,
+          "trades": 16,
           "wins": 3,
-          "pnl_atr": -3.2586,
-          "avg_atr": 0.600532,
+          "pnl_atr": -3.7586,
+          "avg_atr": 0.590725,
           "long": 9,
-          "short": 6
+          "short": 7
         },
         "hour_05": {
           "trades": 4,
           "wins": 0,
           "pnl_atr": -2.05,
-          "avg_atr": 0.574308,
+          "avg_atr": 0.552563,
           "long": 3,
           "short": 1
         },
@@ -1326,7 +1560,7 @@
           "trades": 25,
           "wins": 6,
           "pnl_atr": -3.855,
-          "avg_atr": 0.626566,
+          "avg_atr": 0.604789,
           "long": 20,
           "short": 5
         },
@@ -1334,23 +1568,23 @@
           "trades": 4,
           "wins": 1,
           "pnl_atr": -0.5455,
-          "avg_atr": 0.582676,
+          "avg_atr": 0.561867,
           "long": 3,
           "short": 1
         },
         "hour_11": {
-          "trades": 2,
+          "trades": 3,
           "wins": 1,
-          "pnl_atr": 0.25,
-          "avg_atr": 0.591299,
+          "pnl_atr": -0.25,
+          "avg_atr": 0.569701,
           "long": 1,
-          "short": 1
+          "short": 2
         },
         "hour_17": {
           "trades": 7,
           "wins": 3,
           "pnl_atr": 0.7167,
-          "avg_atr": 0.738941,
+          "avg_atr": 0.721562,
           "long": 3,
           "short": 4
         },
@@ -1358,7 +1592,7 @@
           "trades": 3,
           "wins": 2,
           "pnl_atr": 1.5,
-          "avg_atr": 0.756305,
+          "avg_atr": 0.738977,
           "long": 2,
           "short": 1
         },
@@ -1366,7 +1600,7 @@
           "trades": 4,
           "wins": 1,
           "pnl_atr": -0.5556,
-          "avg_atr": 0.758211,
+          "avg_atr": 0.741408,
           "long": 1,
           "short": 3
         },
@@ -1374,23 +1608,23 @@
           "trades": 2,
           "wins": 1,
           "pnl_atr": 0.4,
-          "avg_atr": 0.621414,
+          "avg_atr": 0.600719,
           "long": 2,
           "short": 0
         },
         "hour_20": {
-          "trades": 2,
+          "trades": 3,
           "wins": 0,
-          "pnl_atr": -1.0455,
-          "avg_atr": 0.722699,
+          "pnl_atr": -1.5455,
+          "avg_atr": 0.686758,
           "long": 1,
-          "short": 1
+          "short": 2
         },
         "day_mon": {
           "trades": 20,
           "wins": 7,
           "pnl_atr": 0.0208,
-          "avg_atr": 0.735482,
+          "avg_atr": 0.714578,
           "long": 13,
           "short": 7
         },
@@ -1398,7 +1632,7 @@
           "trades": 4,
           "wins": 1,
           "pnl_atr": -0.5333,
-          "avg_atr": 0.55953,
+          "avg_atr": 0.537556,
           "long": 4,
           "short": 0
         },
@@ -1406,7 +1640,7 @@
           "trades": 4,
           "wins": 1,
           "pnl_atr": -0.5333,
-          "avg_atr": 0.55953,
+          "avg_atr": 0.537556,
           "long": 4,
           "short": 0
         },
@@ -1414,7 +1648,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 0.72868,
+          "avg_atr": 0.706651,
           "long": 0,
           "short": 0
         },
@@ -1422,7 +1656,7 @@
           "trades": 1,
           "wins": 1,
           "pnl_atr": 1.0,
-          "avg_atr": 0.801767,
+          "avg_atr": 0.794568,
           "long": 1,
           "short": 0
         },
@@ -1430,7 +1664,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.48,
-          "avg_atr": 0.711869,
+          "avg_atr": 0.692063,
           "long": 1,
           "short": 0
         },
@@ -1438,7 +1672,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.5,
-          "avg_atr": 0.698109,
+          "avg_atr": 0.676897,
           "long": 1,
           "short": 0
         },
@@ -1446,7 +1680,7 @@
           "trades": 4,
           "wins": 2,
           "pnl_atr": 0.9583,
-          "avg_atr": 0.669704,
+          "avg_atr": 0.648924,
           "long": 2,
           "short": 2
         },
@@ -1454,7 +1688,7 @@
           "trades": 1,
           "wins": 1,
           "pnl_atr": 1.0,
-          "avg_atr": 0.636889,
+          "avg_atr": 0.614238,
           "long": 1,
           "short": 0
         },
@@ -1462,7 +1696,7 @@
           "trades": 4,
           "wins": 1,
           "pnl_atr": -0.5833,
-          "avg_atr": 0.599782,
+          "avg_atr": 0.57823,
           "long": 3,
           "short": 1
         },
@@ -1470,7 +1704,7 @@
           "trades": 6,
           "wins": 1,
           "pnl_atr": -1.6667,
-          "avg_atr": 0.561798,
+          "avg_atr": 0.54043,
           "long": 5,
           "short": 1
         },
@@ -1478,7 +1712,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.5,
-          "avg_atr": 0.814793,
+          "avg_atr": 0.797424,
           "long": 1,
           "short": 0
         }
@@ -1488,39 +1722,39 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.5417,
-          "avg_atr": 20.15759,
+          "avg_atr": 20.120331,
           "long": 0,
           "short": 1
         },
         "london": {
+          "trades": 3,
+          "wins": 0,
+          "pnl_atr": -1.5417,
+          "avg_atr": 19.26033,
+          "long": 0,
+          "short": 3
+        },
+        "new_york": {
+          "trades": 5,
+          "wins": 1,
+          "pnl_atr": -1.1205,
+          "avg_atr": 20.732021,
+          "long": 0,
+          "short": 5
+        },
+        "overlap_london_new_york": {
           "trades": 2,
           "wins": 0,
           "pnl_atr": -1.0417,
-          "avg_atr": 19.29639,
+          "avg_atr": 20.16115,
           "long": 0,
           "short": 2
-        },
-        "new_york": {
-          "trades": 4,
-          "wins": 1,
-          "pnl_atr": -0.6205,
-          "avg_atr": 20.734656,
-          "long": 0,
-          "short": 4
-        },
-        "overlap_london_new_york": {
-          "trades": 1,
-          "wins": 0,
-          "pnl_atr": -0.5417,
-          "avg_atr": 20.202638,
-          "long": 0,
-          "short": 1
         },
         "day_tue": {
           "trades": 3,
           "wins": 1,
           "pnl_atr": -0.05,
-          "avg_atr": 19.063003,
+          "avg_atr": 19.050148,
           "long": 1,
           "short": 2
         },
@@ -1528,23 +1762,23 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 20.45351,
+          "avg_atr": 20.41678,
           "long": 0,
           "short": 0
         },
         "hour_15": {
-          "trades": 0,
+          "trades": 1,
           "wins": 0,
-          "pnl_atr": 0.0,
-          "avg_atr": 20.560089,
+          "pnl_atr": -0.5,
+          "avg_atr": 20.525105,
           "long": 0,
-          "short": 0
+          "short": 1
         },
         "hour_16": {
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 20.773504,
+          "avg_atr": 20.797918,
           "long": 0,
           "short": 0
         },
@@ -1552,7 +1786,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 21.06941,
+          "avg_atr": 21.094532,
           "long": 0,
           "short": 0
         },
@@ -1560,7 +1794,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.5455,
-          "avg_atr": 21.165282,
+          "avg_atr": 21.193733,
           "long": 0,
           "short": 1
         },
@@ -1568,7 +1802,7 @@
           "trades": 1,
           "wins": 1,
           "pnl_atr": 1.0,
-          "avg_atr": 20.785421,
+          "avg_atr": 20.820595,
           "long": 0,
           "short": 1
         },
@@ -1576,7 +1810,7 @@
           "trades": 3,
           "wins": 1,
           "pnl_atr": -0.0455,
-          "avg_atr": 18.707364,
+          "avg_atr": 18.691578,
           "long": 2,
           "short": 1
         },
@@ -1584,7 +1818,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 20.379699,
+          "avg_atr": 20.380934,
           "long": 0,
           "short": 0
         },
@@ -1592,7 +1826,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.5333,
-          "avg_atr": 24.035874,
+          "avg_atr": 24.139267,
           "long": 0,
           "short": 1
         },
@@ -1600,7 +1834,7 @@
           "trades": 2,
           "wins": 0,
           "pnl_atr": -1.05,
-          "avg_atr": 20.583373,
+          "avg_atr": 20.604325,
           "long": 1,
           "short": 1
         },
@@ -1608,7 +1842,7 @@
           "trades": 4,
           "wins": 1,
           "pnl_atr": -0.6056,
-          "avg_atr": 20.401921,
+          "avg_atr": 20.407351,
           "long": 2,
           "short": 2
         },
@@ -1616,7 +1850,7 @@
           "trades": 2,
           "wins": 0,
           "pnl_atr": -1.05,
-          "avg_atr": 19.82428,
+          "avg_atr": 19.841103,
           "long": 1,
           "short": 1
         },
@@ -1624,7 +1858,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 20.913113,
+          "avg_atr": 20.928244,
           "long": 0,
           "short": 0
         },
@@ -1632,7 +1866,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 21.325047,
+          "avg_atr": 21.334872,
           "long": 0,
           "short": 0
         },
@@ -1640,7 +1874,7 @@
           "trades": 4,
           "wins": 1,
           "pnl_atr": -0.6056,
-          "avg_atr": 19.98634,
+          "avg_atr": 19.982292,
           "long": 2,
           "short": 2
         },
@@ -1648,7 +1882,7 @@
           "trades": 2,
           "wins": 0,
           "pnl_atr": -1.0972,
-          "avg_atr": 20.172998,
+          "avg_atr": 20.153173,
           "long": 0,
           "short": 2
         },
@@ -1656,7 +1890,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 21.652261,
+          "avg_atr": 21.652262,
           "long": 0,
           "short": 0
         },
@@ -1664,7 +1898,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 21.206565,
+          "avg_atr": 21.208211,
           "long": 0,
           "short": 0
         },
@@ -1672,7 +1906,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.5556,
-          "avg_atr": 20.307531,
+          "avg_atr": 20.307759,
           "long": 0,
           "short": 1
         },
@@ -1680,7 +1914,7 @@
           "trades": 1,
           "wins": 1,
           "pnl_atr": 1.0,
-          "avg_atr": 19.453533,
+          "avg_atr": 19.443832,
           "long": 1,
           "short": 0
         },
@@ -1688,7 +1922,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 18.91604,
+          "avg_atr": 18.915937,
           "long": 0,
           "short": 0
         },
@@ -1696,7 +1930,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.55,
-          "avg_atr": 18.592298,
+          "avg_atr": 18.585528,
           "long": 1,
           "short": 0
         },
@@ -1704,7 +1938,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.5,
-          "avg_atr": 18.456303,
+          "avg_atr": 18.432126,
           "long": 0,
           "short": 1
         },
@@ -1712,7 +1946,7 @@
           "trades": 1,
           "wins": 0,
           "pnl_atr": -0.5,
-          "avg_atr": 18.456303,
+          "avg_atr": 18.432126,
           "long": 0,
           "short": 1
         },
@@ -1720,7 +1954,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 18.459084,
+          "avg_atr": 18.442262,
           "long": 0,
           "short": 0
         },
@@ -1728,7 +1962,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 18.417314,
+          "avg_atr": 18.402587,
           "long": 0,
           "short": 0
         },
@@ -1736,7 +1970,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 18.591289,
+          "avg_atr": 18.545046,
           "long": 0,
           "short": 0
         },
@@ -1744,7 +1978,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 18.891739,
+          "avg_atr": 18.84425,
           "long": 0,
           "short": 0
         },
@@ -1752,7 +1986,7 @@
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 19.630322,
+          "avg_atr": 19.577413,
           "long": 0,
           "short": 0
         },
@@ -1765,18 +1999,18 @@
           "short": 0
         },
         "day_mon": {
-          "trades": 2,
+          "trades": 3,
           "wins": 0,
-          "pnl_atr": -1.0833,
-          "avg_atr": 21.814217,
+          "pnl_atr": -1.5833,
+          "avg_atr": 21.847554,
           "long": 0,
-          "short": 2
+          "short": 3
         },
         "hour_22": {
           "trades": 0,
           "wins": 0,
           "pnl_atr": 0.0,
-          "avg_atr": 18.849956,
+          "avg_atr": 18.859762,
           "long": 0,
           "short": 0
         }
