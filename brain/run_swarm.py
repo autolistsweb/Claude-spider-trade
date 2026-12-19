@@ -240,11 +240,27 @@ DEFAULTS = {
 }
 
 
+# Scalper profile (the £100/day hunt): many small trades, tight targets,
+# fast turnover. Entry/SL/TP are already in ATR units per picture; for a
+# scalper we keep the picture's stop but take the target early and cap it so
+# spread (the scalp killer) is covered before we bank.
+SCALPER = {
+    "min_net_score": 0.10,       # act on far more signals
+    "learning_rate": 0.08,       # adapt faster from many small trades
+    "entry_timeout_bars": 3,     # a scalp entry that isn't filled is gone
+    "train_fraction": 0.6,
+    "daily_brake_atr": 1.5,      # a bad day stops the scalper sooner
+    "target_cap_atr": 0.8,       # bank at 0.8 ATR of profit, don't hold for the full 2-3
+    "min_spread_cover": 2,       # never take a scalp whose target can't cover 2x the spread
+}
+
+
 def run_one(symbol: str, tf: str, cfg: dict) -> RunStats | None:
     bars = load_bars(symbol, tf)
     if bars is None or len(bars) < 800:
         return None
     swarm = Swarm.load_from_disk()
+    swarm.target_cap_atr = cfg.get("target_cap_atr")
     split = int(len(bars) * cfg["train_fraction"])
 
     warm = simulate(swarm, bars, 60, split, cfg)                 # in-sample, learning
@@ -306,8 +322,9 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--symbol")
     ap.add_argument("--tf")
-    ap.add_argument("--min-net-score", type=float, default=DEFAULTS["min_net_score"])
-    ap.add_argument("--learning-rate", type=float, default=DEFAULTS["learning_rate"])
+    ap.add_argument("--min-net-score", type=float, default=None)
+    ap.add_argument("--learning-rate", type=float, default=None)
+    ap.add_argument("--scalper", action="store_true", help="use the fast scalper profile (low gate, early target, tight brakes)")
     ap.add_argument("--reset", action="store_true", help="start weights from zero")
     ap.add_argument("--export-weights", action="store_true", help="also write spider_weights_mt4.json for the EA")
     args = ap.parse_args()
@@ -317,9 +334,13 @@ def main() -> int:
         WEIGHTS_PATH.unlink()
         print("weights reset")
 
-    cfg = dict(DEFAULTS)
-    cfg["min_net_score"] = args.min_net_score
-    cfg["learning_rate"] = args.learning_rate
+    cfg = dict(SCALPER if args.scalper else DEFAULTS)
+    if args.min_net_score is not None:
+        cfg["min_net_score"] = args.min_net_score
+    if args.learning_rate is not None:
+        cfg["learning_rate"] = args.learning_rate
+    if args.scalper:
+        cfg["target_cap_atr"] = SCALPER["target_cap_atr"]
 
     if args.symbol and args.tf:
         datasets = [(args.symbol, args.tf.upper(), 0)]

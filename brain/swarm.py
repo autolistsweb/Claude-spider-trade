@@ -162,10 +162,11 @@ class Decision:
 
 
 class Swarm:
-    def __init__(self, weights: dict[str, dict] | None = None) -> None:
+    def __init__(self, weights: dict[str, dict] | None = None, target_cap_atr: float | None = None) -> None:
         self.spiders: dict[str, SpiderState] = {d.spider_id: SpiderState(d) for d in ROSTER}
         self.clock = SessionSpider()          # the time-zone spider
         self.session_gate = 0.30              # refuse trades below this window quality
+        self.target_cap_atr = target_cap_atr  # scalper: bank before the full target
         if weights:
             self.load(weights)
 
@@ -207,7 +208,11 @@ class Swarm:
         offset = pb.entry_atr * a * direction
         entry = close + offset
         stop = entry - pb.stop_atr * a * direction
-        target = entry + pb.target_atr * a * direction
+        # scalper mode caps the take-profit so small wins bank fast and turn over
+        target_atr = pb.target_atr
+        if self.target_cap_atr and self.target_cap_atr > 0:
+            target_atr = min(target_atr, self.target_cap_atr)
+        target = entry + target_atr * a * direction
         if stop <= 0 or target <= 0 or stop == target:
             return None
         return Vote(

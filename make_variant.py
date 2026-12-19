@@ -37,7 +37,7 @@ def main() -> int:
     meta = VARIANTS[name]
     symbol, repo, label = meta["symbol"], meta["repo"], meta["label"]
 
-    stage = HERE.parent / f"variant-{name}"
+    stage = HERE.parent / f"variant-{name}-{os.getpid()}"
     if stage.exists():
         shutil.rmtree(stage)
     # copy the project, minus git history and build artifacts
